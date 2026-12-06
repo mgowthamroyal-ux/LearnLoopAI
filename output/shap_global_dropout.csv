@@ -1,0 +1,15 @@
+feature,mean_abs_shap
+progress_pct_at_check,0.51327544
+quiz_fail_count,0.24209283
+quiz_avg_score,0.19805074
+avg_time_per_lesson,0.017135236
+days_since_last_activity,0.0025458806
+prior_courses_completed,0.00045258802
+learner_education_level,0.00043329888
+days_since_enroll,0.00027915306
+learner_role,0.0001893154
+course_duration_hours,0.00015362033
+enrollment_source,0.0001324601
+prior_dropouts,0.0
+course_difficulty,0.0
+country,0.0

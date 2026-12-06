@@ -1,0 +1,11 @@
+feature,mean_abs_shap
+quiz_avg,11.165817
+lessons_completed_pct,4.211535
+time_per_lesson,2.1593835
+quiz_max,1.9439795
+quiz_min,0.3087081
+quiz_trend,0.108085446
+prior_course_scores,0.049249757
+prior_avg_score,0.0345397
+learner_education,0.012535069
+course_difficulty,0.00852015
