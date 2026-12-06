@@ -1,0 +1,36 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs and generated output
+logs/
+output/
+*.log
+
+# Local vector database
+chroma_db/
+
+# Backup files
+*.bak
+*.zip
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+.DS_Store
+Thumbs.db

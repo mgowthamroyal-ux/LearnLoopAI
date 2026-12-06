@@ -1,0 +1,80 @@
+## 3601|901|Design lesson 1
+Design lesson 1. Whitespace guides the eye through a layout. Typography sets the tone of a design. A grid keeps elements aligned and consistent.
+## 3602|901|Design lesson 2
+Design lesson 2. Whitespace guides the eye through a layout. A grid keeps elements aligned and consistent. Typography sets the tone of a design.
+## 3603|901|Design lesson 3
+Design lesson 3. User research shows what people really need. Typography sets the tone of a design. Contrast makes text easy to read.
+## 3604|901|Design lesson 4
+Design lesson 4. Typography sets the tone of a design. User research shows what people really need. A grid keeps elements aligned and consistent.
+## 3605|902|Design lesson 5
+Design lesson 5. A grid keeps elements aligned and consistent. Whitespace guides the eye through a layout. Typography sets the tone of a design.
+## 3606|902|Design lesson 6
+Design lesson 6. Whitespace guides the eye through a layout. A grid keeps elements aligned and consistent. Typography sets the tone of a design.
+## 3607|902|Design lesson 7
+Design lesson 7. User research shows what people really need. Typography sets the tone of a design. A grid keeps elements aligned and consistent.
+## 3608|902|Design lesson 8
+Design lesson 8. User research shows what people really need. Whitespace guides the eye through a layout. Typography sets the tone of a design.
+## 3609|903|Design lesson 9
+Design lesson 9. Contrast makes text easy to read. A grid keeps elements aligned and consistent. Typography sets the tone of a design.
+## 3610|903|Design lesson 10
+Design lesson 10. Typography sets the tone of a design. Contrast makes text easy to read. Whitespace guides the eye through a layout.
+## 3611|903|Design lesson 11
+Design lesson 11. User research shows what people really need. Typography sets the tone of a design. Contrast makes text easy to read.
+## 3612|903|Design lesson 12
+Design lesson 12. Contrast makes text easy to read. User research shows what people really need. A grid keeps elements aligned and consistent.
+## 3613|904|Design lesson 13
+Design lesson 13. Contrast makes text easy to read. A grid keeps elements aligned and consistent. User research shows what people really need.
+## 3614|904|Design lesson 14
+Design lesson 14. A grid keeps elements aligned and consistent. Contrast makes text easy to read. Typography sets the tone of a design.
+## 3615|904|Design lesson 15
+Design lesson 15. Whitespace guides the eye through a layout. Typography sets the tone of a design. Contrast makes text easy to read.
+## 3616|904|Design lesson 16
+Design lesson 16. User research shows what people really need. Typography sets the tone of a design. Whitespace guides the eye through a layout.
+## 3617|905|Design lesson 17
+Design lesson 17. User research shows what people really need. Contrast makes text easy to read. A grid keeps elements aligned and consistent.
+## 3618|905|Design lesson 18
+Design lesson 18. Contrast makes text easy to read. Typography sets the tone of a design. Whitespace guides the eye through a layout.
+## 3619|905|Design lesson 19
+Design lesson 19. A grid keeps elements aligned and consistent. Whitespace guides the eye through a layout. User research shows what people really need.
+## 3620|905|Design lesson 20
+Design lesson 20. Contrast makes text easy to read. A grid keeps elements aligned and consistent. Whitespace guides the eye through a layout.
+## 3621|906|Design lesson 21
+Design lesson 21. Typography sets the tone of a design. A grid keeps elements aligned and consistent. Whitespace guides the eye through a layout.
+## 3622|906|Design lesson 22
+Design lesson 22. A grid keeps elements aligned and consistent. Typography sets the tone of a design. Contrast makes text easy to read.
+## 3623|906|Design lesson 23
+Design lesson 23. Typography sets the tone of a design. Contrast makes text easy to read. Whitespace guides the eye through a layout.
+## 3624|906|Design lesson 24
+Design lesson 24. Contrast makes text easy to read. User research shows what people really need. A grid keeps elements aligned and consistent.
+## 3625|907|Design lesson 25
+Design lesson 25. Typography sets the tone of a design. Contrast makes text easy to read. User research shows what people really need.
+## 3626|907|Design lesson 26
+Design lesson 26. Whitespace guides the eye through a layout. Typography sets the tone of a design. A grid keeps elements aligned and consistent.
+## 3627|907|Design lesson 27
+Design lesson 27. Typography sets the tone of a design. A grid keeps elements aligned and consistent. Whitespace guides the eye through a layout.
+## 3628|907|Design lesson 28
+Design lesson 28. A grid keeps elements aligned and consistent. Typography sets the tone of a design. Contrast makes text easy to read.
+## 3629|908|Design lesson 29
+Design lesson 29. Typography sets the tone of a design. Whitespace guides the eye through a layout. A grid keeps elements aligned and consistent.
+## 3630|908|Design lesson 30
+Design lesson 30. Typography sets the tone of a design. Whitespace guides the eye through a layout. User research shows what people really need.
+## 3631|908|Design lesson 31
+Design lesson 31. Typography sets the tone of a design. A grid keeps elements aligned and consistent. Whitespace guides the eye through a layout.
+## 3632|908|Design lesson 32
+Design lesson 32. Typography sets the tone of a design. Contrast makes text easy to read. User research shows what people really need.
+## 3633|909|Design lesson 33
+Design lesson 33. A grid keeps elements aligned and consistent. User research shows what people really need. Typography sets the tone of a design.
+## 3634|909|Design lesson 34
+Design lesson 34. Typography sets the tone of a design. User research shows what people really need. Contrast makes text easy to read.
+## 3635|909|Design lesson 35
+Design lesson 35. A grid keeps elements aligned and consistent. Typography sets the tone of a design. User research shows what people really need.
+## 3636|909|Design lesson 36
+Design lesson 36. Whitespace guides the eye through a layout. Contrast makes text easy to read. User research shows what people really need.
+## 3637|910|Design lesson 37
+Design lesson 37. Typography sets the tone of a design. Whitespace guides the eye through a layout. A grid keeps elements aligned and consistent.
+## 3638|910|Design lesson 38
+Design lesson 38. User research shows what people really need. Contrast makes text easy to read. Typography sets the tone of a design.
+## 3639|910|Design lesson 39
+Design lesson 39. Typography sets the tone of a design. Whitespace guides the eye through a layout. User research shows what people really need.
+## 3640|910|Design lesson 40
+Design lesson 40. Typography sets the tone of a design. User research shows what people really need. Whitespace guides the eye through a layout.

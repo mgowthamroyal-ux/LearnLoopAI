@@ -1,0 +1,80 @@
+## 5681|1421|Programming lesson 1
+Programming lesson 1. Unit tests catch bugs before users do. A function groups reusable steps under one name. A loop repeats work until a condition is met.
+## 5682|1421|Programming lesson 2
+Programming lesson 2. A function groups reusable steps under one name. Version control records every change to your code. A loop repeats work until a condition is met.
+## 5683|1421|Programming lesson 3
+Programming lesson 3. Unit tests catch bugs before users do. Readable names make code easier to maintain. A loop repeats work until a condition is met.
+## 5684|1421|Programming lesson 4
+Programming lesson 4. A function groups reusable steps under one name. Readable names make code easier to maintain. Unit tests catch bugs before users do.
+## 5685|1422|Programming lesson 5
+Programming lesson 5. A function groups reusable steps under one name. Readable names make code easier to maintain. A loop repeats work until a condition is met.
+## 5686|1422|Programming lesson 6
+Programming lesson 6. Version control records every change to your code. Readable names make code easier to maintain. A loop repeats work until a condition is met.
+## 5687|1422|Programming lesson 7
+Programming lesson 7. A loop repeats work until a condition is met. A function groups reusable steps under one name. Unit tests catch bugs before users do.
+## 5688|1422|Programming lesson 8
+Programming lesson 8. Unit tests catch bugs before users do. Readable names make code easier to maintain. Version control records every change to your code.
+## 5689|1423|Programming lesson 9
+Programming lesson 9. Unit tests catch bugs before users do. A loop repeats work until a condition is met. Readable names make code easier to maintain.
+## 5690|1423|Programming lesson 10
+Programming lesson 10. A loop repeats work until a condition is met. Readable names make code easier to maintain. Unit tests catch bugs before users do.
+## 5691|1423|Programming lesson 11
+Programming lesson 11. Version control records every change to your code. A loop repeats work until a condition is met. Readable names make code easier to maintain.
+## 5692|1423|Programming lesson 12
+Programming lesson 12. Readable names make code easier to maintain. Version control records every change to your code. A function groups reusable steps under one name.
+## 5693|1424|Programming lesson 13
+Programming lesson 13. A loop repeats work until a condition is met. A function groups reusable steps under one name. Unit tests catch bugs before users do.
+## 5694|1424|Programming lesson 14
+Programming lesson 14. Version control records every change to your code. A function groups reusable steps under one name. Readable names make code easier to maintain.
+## 5695|1424|Programming lesson 15
+Programming lesson 15. A function groups reusable steps under one name. Readable names make code easier to maintain. A loop repeats work until a condition is met.
+## 5696|1424|Programming lesson 16
+Programming lesson 16. A loop repeats work until a condition is met. Readable names make code easier to maintain. Version control records every change to your code.
+## 5697|1425|Programming lesson 17
+Programming lesson 17. A function groups reusable steps under one name. Version control records every change to your code. Readable names make code easier to maintain.
+## 5698|1425|Programming lesson 18
+Programming lesson 18. Version control records every change to your code. A loop repeats work until a condition is met. Readable names make code easier to maintain.
+## 5699|1425|Programming lesson 19
+Programming lesson 19. Unit tests catch bugs before users do. Readable names make code easier to maintain. A function groups reusable steps under one name.
+## 5700|1425|Programming lesson 20
+Programming lesson 20. Readable names make code easier to maintain. A function groups reusable steps under one name. A loop repeats work until a condition is met.
+## 5701|1426|Programming lesson 21
+Programming lesson 21. Version control records every change to your code. Readable names make code easier to maintain. Unit tests catch bugs before users do.
+## 5702|1426|Programming lesson 22
+Programming lesson 22. Version control records every change to your code. Unit tests catch bugs before users do. A loop repeats work until a condition is met.
+## 5703|1426|Programming lesson 23
+Programming lesson 23. Unit tests catch bugs before users do. A loop repeats work until a condition is met. A function groups reusable steps under one name.
+## 5704|1426|Programming lesson 24
+Programming lesson 24. Readable names make code easier to maintain. A function groups reusable steps under one name. A loop repeats work until a condition is met.
+## 5705|1427|Programming lesson 25
+Programming lesson 25. A function groups reusable steps under one name. Version control records every change to your code. A loop repeats work until a condition is met.
+## 5706|1427|Programming lesson 26
+Programming lesson 26. A loop repeats work until a condition is met. Unit tests catch bugs before users do. A function groups reusable steps under one name.
+## 5707|1427|Programming lesson 27
+Programming lesson 27. A loop repeats work until a condition is met. Readable names make code easier to maintain. Unit tests catch bugs before users do.
+## 5708|1427|Programming lesson 28
+Programming lesson 28. Version control records every change to your code. Readable names make code easier to maintain. A function groups reusable steps under one name.
+## 5709|1428|Programming lesson 29
+Programming lesson 29. Readable names make code easier to maintain. A function groups reusable steps under one name. Unit tests catch bugs before users do.
+## 5710|1428|Programming lesson 30
+Programming lesson 30. Unit tests catch bugs before users do. A function groups reusable steps under one name. Version control records every change to your code.
+## 5711|1428|Programming lesson 31
+Programming lesson 31. A loop repeats work until a condition is met. Unit tests catch bugs before users do. Readable names make code easier to maintain.
+## 5712|1428|Programming lesson 32
+Programming lesson 32. Version control records every change to your code. A function groups reusable steps under one name. Unit tests catch bugs before users do.
+## 5713|1429|Programming lesson 33
+Programming lesson 33. A loop repeats work until a condition is met. Version control records every change to your code. A function groups reusable steps under one name.
+## 5714|1429|Programming lesson 34
+Programming lesson 34. Unit tests catch bugs before users do. A loop repeats work until a condition is met. Version control records every change to your code.
+## 5715|1429|Programming lesson 35
+Programming lesson 35. Unit tests catch bugs before users do. A function groups reusable steps under one name. Readable names make code easier to maintain.
+## 5716|1429|Programming lesson 36
+Programming lesson 36. A loop repeats work until a condition is met. Readable names make code easier to maintain. A function groups reusable steps under one name.
+## 5717|1430|Programming lesson 37
+Programming lesson 37. A loop repeats work until a condition is met. A function groups reusable steps under one name. Version control records every change to your code.
+## 5718|1430|Programming lesson 38
+Programming lesson 38. A function groups reusable steps under one name. Version control records every change to your code. A loop repeats work until a condition is met.
+## 5719|1430|Programming lesson 39
+Programming lesson 39. Readable names make code easier to maintain. Unit tests catch bugs before users do. Version control records every change to your code.
+## 5720|1430|Programming lesson 40
+Programming lesson 40. Unit tests catch bugs before users do. Version control records every change to your code. A loop repeats work until a condition is met.

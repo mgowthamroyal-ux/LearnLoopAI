@@ -1,0 +1,80 @@
+## 2921|731|Data lesson 1
+Data lesson 1. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution.
+## 2922|731|Data lesson 2
+Data lesson 2. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises.
+## 2923|731|Data lesson 3
+Data lesson 3. A chart helps compare groups at a glance. Averages hide outliers so always inspect the distribution. Cleaning data means fixing missing values and duplicates.
+## 2924|731|Data lesson 4
+Data lesson 4. A train test split checks whether a model generalises. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns.
+## 2925|732|Data lesson 5
+Data lesson 5. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises. A DataFrame stores tabular data in rows and columns.
+## 2926|732|Data lesson 6
+Data lesson 6. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution. Cleaning data means fixing missing values and duplicates.
+## 2927|732|Data lesson 7
+Data lesson 7. A chart helps compare groups at a glance. Averages hide outliers so always inspect the distribution. A train test split checks whether a model generalises.
+## 2928|732|Data lesson 8
+Data lesson 8. Cleaning data means fixing missing values and duplicates. A chart helps compare groups at a glance. A train test split checks whether a model generalises.
+## 2929|733|Data lesson 9
+Data lesson 9. A train test split checks whether a model generalises. A DataFrame stores tabular data in rows and columns. A chart helps compare groups at a glance.
+## 2930|733|Data lesson 10
+Data lesson 10. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns.
+## 2931|733|Data lesson 11
+Data lesson 11. A chart helps compare groups at a glance. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns.
+## 2932|733|Data lesson 12
+Data lesson 12. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates.
+## 2933|734|Data lesson 13
+Data lesson 13. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns. Averages hide outliers so always inspect the distribution.
+## 2934|734|Data lesson 14
+Data lesson 14. A chart helps compare groups at a glance. A train test split checks whether a model generalises. A DataFrame stores tabular data in rows and columns.
+## 2935|734|Data lesson 15
+Data lesson 15. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns. Averages hide outliers so always inspect the distribution.
+## 2936|734|Data lesson 16
+Data lesson 16. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution.
+## 2937|735|Data lesson 17
+Data lesson 17. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns.
+## 2938|735|Data lesson 18
+Data lesson 18. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution.
+## 2939|735|Data lesson 19
+Data lesson 19. Averages hide outliers so always inspect the distribution. Cleaning data means fixing missing values and duplicates. A DataFrame stores tabular data in rows and columns.
+## 2940|735|Data lesson 20
+Data lesson 20. A train test split checks whether a model generalises. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns.
+## 2941|736|Data lesson 21
+Data lesson 21. A DataFrame stores tabular data in rows and columns. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution.
+## 2942|736|Data lesson 22
+Data lesson 22. A chart helps compare groups at a glance. Cleaning data means fixing missing values and duplicates. A DataFrame stores tabular data in rows and columns.
+## 2943|736|Data lesson 23
+Data lesson 23. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance. Cleaning data means fixing missing values and duplicates.
+## 2944|736|Data lesson 24
+Data lesson 24. A DataFrame stores tabular data in rows and columns. A chart helps compare groups at a glance. Averages hide outliers so always inspect the distribution.
+## 2945|737|Data lesson 25
+Data lesson 25. Cleaning data means fixing missing values and duplicates. A chart helps compare groups at a glance. A train test split checks whether a model generalises.
+## 2946|737|Data lesson 26
+Data lesson 26. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates.
+## 2947|737|Data lesson 27
+Data lesson 27. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns.
+## 2948|737|Data lesson 28
+Data lesson 28. A chart helps compare groups at a glance. Averages hide outliers so always inspect the distribution. Cleaning data means fixing missing values and duplicates.
+## 2949|738|Data lesson 29
+Data lesson 29. A DataFrame stores tabular data in rows and columns. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises.
+## 2950|738|Data lesson 30
+Data lesson 30. Cleaning data means fixing missing values and duplicates. A DataFrame stores tabular data in rows and columns. A chart helps compare groups at a glance.
+## 2951|738|Data lesson 31
+Data lesson 31. A DataFrame stores tabular data in rows and columns. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance.
+## 2952|738|Data lesson 32
+Data lesson 32. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises.
+## 2953|739|Data lesson 33
+Data lesson 33. A train test split checks whether a model generalises. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns.
+## 2954|739|Data lesson 34
+Data lesson 34. A chart helps compare groups at a glance. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution.
+## 2955|739|Data lesson 35
+Data lesson 35. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution.
+## 2956|739|Data lesson 36
+Data lesson 36. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises.
+## 2957|740|Data lesson 37
+Data lesson 37. Averages hide outliers so always inspect the distribution. A train test split checks whether a model generalises. A chart helps compare groups at a glance.
+## 2958|740|Data lesson 38
+Data lesson 38. A train test split checks whether a model generalises. A DataFrame stores tabular data in rows and columns. A chart helps compare groups at a glance.
+## 2959|740|Data lesson 39
+Data lesson 39. A DataFrame stores tabular data in rows and columns. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution.
+## 2960|740|Data lesson 40
+Data lesson 40. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises. A chart helps compare groups at a glance.

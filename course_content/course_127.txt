@@ -1,0 +1,80 @@
+## 5041|1261|Data lesson 1
+Data lesson 1. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates. A chart helps compare groups at a glance.
+## 5042|1261|Data lesson 2
+Data lesson 2. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates.
+## 5043|1261|Data lesson 3
+Data lesson 3. A chart helps compare groups at a glance. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates.
+## 5044|1261|Data lesson 4
+Data lesson 4. Averages hide outliers so always inspect the distribution. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises.
+## 5045|1262|Data lesson 5
+Data lesson 5. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance. A train test split checks whether a model generalises.
+## 5046|1262|Data lesson 6
+Data lesson 6. A train test split checks whether a model generalises. A DataFrame stores tabular data in rows and columns. Averages hide outliers so always inspect the distribution.
+## 5047|1262|Data lesson 7
+Data lesson 7. A train test split checks whether a model generalises. A DataFrame stores tabular data in rows and columns. Cleaning data means fixing missing values and duplicates.
+## 5048|1262|Data lesson 8
+Data lesson 8. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution.
+## 5049|1263|Data lesson 9
+Data lesson 9. A train test split checks whether a model generalises. A chart helps compare groups at a glance. Averages hide outliers so always inspect the distribution.
+## 5050|1263|Data lesson 10
+Data lesson 10. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises.
+## 5051|1263|Data lesson 11
+Data lesson 11. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates. A chart helps compare groups at a glance.
+## 5052|1263|Data lesson 12
+Data lesson 12. A chart helps compare groups at a glance. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates.
+## 5053|1264|Data lesson 13
+Data lesson 13. A DataFrame stores tabular data in rows and columns. Averages hide outliers so always inspect the distribution. Cleaning data means fixing missing values and duplicates.
+## 5054|1264|Data lesson 14
+Data lesson 14. Averages hide outliers so always inspect the distribution. A train test split checks whether a model generalises. A chart helps compare groups at a glance.
+## 5055|1264|Data lesson 15
+Data lesson 15. A chart helps compare groups at a glance. Cleaning data means fixing missing values and duplicates. A DataFrame stores tabular data in rows and columns.
+## 5056|1264|Data lesson 16
+Data lesson 16. A chart helps compare groups at a glance. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution.
+## 5057|1265|Data lesson 17
+Data lesson 17. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns.
+## 5058|1265|Data lesson 18
+Data lesson 18. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance. A train test split checks whether a model generalises.
+## 5059|1265|Data lesson 19
+Data lesson 19. A train test split checks whether a model generalises. A chart helps compare groups at a glance. Cleaning data means fixing missing values and duplicates.
+## 5060|1265|Data lesson 20
+Data lesson 20. A train test split checks whether a model generalises. A DataFrame stores tabular data in rows and columns. Averages hide outliers so always inspect the distribution.
+## 5061|1266|Data lesson 21
+Data lesson 21. A train test split checks whether a model generalises. Cleaning data means fixing missing values and duplicates. A chart helps compare groups at a glance.
+## 5062|1266|Data lesson 22
+Data lesson 22. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns.
+## 5063|1266|Data lesson 23
+Data lesson 23. Averages hide outliers so always inspect the distribution. A train test split checks whether a model generalises. A chart helps compare groups at a glance.
+## 5064|1266|Data lesson 24
+Data lesson 24. A train test split checks whether a model generalises. A DataFrame stores tabular data in rows and columns. Cleaning data means fixing missing values and duplicates.
+## 5065|1267|Data lesson 25
+Data lesson 25. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance. A train test split checks whether a model generalises.
+## 5066|1267|Data lesson 26
+Data lesson 26. A DataFrame stores tabular data in rows and columns. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution.
+## 5067|1267|Data lesson 27
+Data lesson 27. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance.
+## 5068|1267|Data lesson 28
+Data lesson 28. A chart helps compare groups at a glance. A DataFrame stores tabular data in rows and columns. Averages hide outliers so always inspect the distribution.
+## 5069|1268|Data lesson 29
+Data lesson 29. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns.
+## 5070|1268|Data lesson 30
+Data lesson 30. A chart helps compare groups at a glance. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns.
+## 5071|1268|Data lesson 31
+Data lesson 31. A chart helps compare groups at a glance. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution.
+## 5072|1268|Data lesson 32
+Data lesson 32. A DataFrame stores tabular data in rows and columns. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises.
+## 5073|1269|Data lesson 33
+Data lesson 33. Cleaning data means fixing missing values and duplicates. A train test split checks whether a model generalises. A chart helps compare groups at a glance.
+## 5074|1269|Data lesson 34
+Data lesson 34. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution. A DataFrame stores tabular data in rows and columns.
+## 5075|1269|Data lesson 35
+Data lesson 35. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises. A chart helps compare groups at a glance.
+## 5076|1269|Data lesson 36
+Data lesson 36. A DataFrame stores tabular data in rows and columns. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution.
+## 5077|1270|Data lesson 37
+Data lesson 37. A DataFrame stores tabular data in rows and columns. Averages hide outliers so always inspect the distribution. Cleaning data means fixing missing values and duplicates.
+## 5078|1270|Data lesson 38
+Data lesson 38. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution. A train test split checks whether a model generalises.
+## 5079|1270|Data lesson 39
+Data lesson 39. A train test split checks whether a model generalises. Averages hide outliers so always inspect the distribution. A chart helps compare groups at a glance.
+## 5080|1270|Data lesson 40
+Data lesson 40. Cleaning data means fixing missing values and duplicates. Averages hide outliers so always inspect the distribution. A train test split checks whether a model generalises.

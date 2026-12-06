@@ -1,0 +1,80 @@
+## 5081|1271|Language lesson 1
+Language lesson 1. Vocabulary grows fastest through daily reading. Listening practice trains the ear for natural speed. Grammar rules make sentences clear.
+## 5082|1271|Language lesson 2
+Language lesson 2. Pronunciation improves with shadowing native speakers. Grammar rules make sentences clear. Listening practice trains the ear for natural speed.
+## 5083|1271|Language lesson 3
+Language lesson 3. Grammar rules make sentences clear. Listening practice trains the ear for natural speed. Pronunciation improves with shadowing native speakers.
+## 5084|1271|Language lesson 4
+Language lesson 4. Pronunciation improves with shadowing native speakers. Listening practice trains the ear for natural speed. Vocabulary grows fastest through daily reading.
+## 5085|1272|Language lesson 5
+Language lesson 5. Pronunciation improves with shadowing native speakers. Listening practice trains the ear for natural speed. Verb tenses show when an action happens.
+## 5086|1272|Language lesson 6
+Language lesson 6. Pronunciation improves with shadowing native speakers. Verb tenses show when an action happens. Grammar rules make sentences clear.
+## 5087|1272|Language lesson 7
+Language lesson 7. Listening practice trains the ear for natural speed. Pronunciation improves with shadowing native speakers. Verb tenses show when an action happens.
+## 5088|1272|Language lesson 8
+Language lesson 8. Pronunciation improves with shadowing native speakers. Vocabulary grows fastest through daily reading. Verb tenses show when an action happens.
+## 5089|1273|Language lesson 9
+Language lesson 9. Grammar rules make sentences clear. Vocabulary grows fastest through daily reading. Verb tenses show when an action happens.
+## 5090|1273|Language lesson 10
+Language lesson 10. Grammar rules make sentences clear. Vocabulary grows fastest through daily reading. Verb tenses show when an action happens.
+## 5091|1273|Language lesson 11
+Language lesson 11. Vocabulary grows fastest through daily reading. Listening practice trains the ear for natural speed. Grammar rules make sentences clear.
+## 5092|1273|Language lesson 12
+Language lesson 12. Listening practice trains the ear for natural speed. Vocabulary grows fastest through daily reading. Grammar rules make sentences clear.
+## 5093|1274|Language lesson 13
+Language lesson 13. Listening practice trains the ear for natural speed. Grammar rules make sentences clear. Vocabulary grows fastest through daily reading.
+## 5094|1274|Language lesson 14
+Language lesson 14. Vocabulary grows fastest through daily reading. Grammar rules make sentences clear. Listening practice trains the ear for natural speed.
+## 5095|1274|Language lesson 15
+Language lesson 15. Pronunciation improves with shadowing native speakers. Listening practice trains the ear for natural speed. Vocabulary grows fastest through daily reading.
+## 5096|1274|Language lesson 16
+Language lesson 16. Pronunciation improves with shadowing native speakers. Listening practice trains the ear for natural speed. Grammar rules make sentences clear.
+## 5097|1275|Language lesson 17
+Language lesson 17. Vocabulary grows fastest through daily reading. Verb tenses show when an action happens. Listening practice trains the ear for natural speed.
+## 5098|1275|Language lesson 18
+Language lesson 18. Grammar rules make sentences clear. Listening practice trains the ear for natural speed. Verb tenses show when an action happens.
+## 5099|1275|Language lesson 19
+Language lesson 19. Grammar rules make sentences clear. Verb tenses show when an action happens. Listening practice trains the ear for natural speed.
+## 5100|1275|Language lesson 20
+Language lesson 20. Pronunciation improves with shadowing native speakers. Vocabulary grows fastest through daily reading. Verb tenses show when an action happens.
+## 5101|1276|Language lesson 21
+Language lesson 21. Grammar rules make sentences clear. Vocabulary grows fastest through daily reading. Pronunciation improves with shadowing native speakers.
+## 5102|1276|Language lesson 22
+Language lesson 22. Listening practice trains the ear for natural speed. Grammar rules make sentences clear. Vocabulary grows fastest through daily reading.
+## 5103|1276|Language lesson 23
+Language lesson 23. Verb tenses show when an action happens. Grammar rules make sentences clear. Listening practice trains the ear for natural speed.
+## 5104|1276|Language lesson 24
+Language lesson 24. Listening practice trains the ear for natural speed. Grammar rules make sentences clear. Verb tenses show when an action happens.
+## 5105|1277|Language lesson 25
+Language lesson 25. Pronunciation improves with shadowing native speakers. Listening practice trains the ear for natural speed. Grammar rules make sentences clear.
+## 5106|1277|Language lesson 26
+Language lesson 26. Listening practice trains the ear for natural speed. Vocabulary grows fastest through daily reading. Grammar rules make sentences clear.
+## 5107|1277|Language lesson 27
+Language lesson 27. Grammar rules make sentences clear. Listening practice trains the ear for natural speed. Vocabulary grows fastest through daily reading.
+## 5108|1277|Language lesson 28
+Language lesson 28. Grammar rules make sentences clear. Verb tenses show when an action happens. Listening practice trains the ear for natural speed.
+## 5109|1278|Language lesson 29
+Language lesson 29. Vocabulary grows fastest through daily reading. Grammar rules make sentences clear. Verb tenses show when an action happens.
+## 5110|1278|Language lesson 30
+Language lesson 30. Pronunciation improves with shadowing native speakers. Grammar rules make sentences clear. Vocabulary grows fastest through daily reading.
+## 5111|1278|Language lesson 31
+Language lesson 31. Verb tenses show when an action happens. Grammar rules make sentences clear. Vocabulary grows fastest through daily reading.
+## 5112|1278|Language lesson 32
+Language lesson 32. Pronunciation improves with shadowing native speakers. Verb tenses show when an action happens. Grammar rules make sentences clear.
+## 5113|1279|Language lesson 33
+Language lesson 33. Grammar rules make sentences clear. Pronunciation improves with shadowing native speakers. Verb tenses show when an action happens.
+## 5114|1279|Language lesson 34
+Language lesson 34. Grammar rules make sentences clear. Pronunciation improves with shadowing native speakers. Verb tenses show when an action happens.
+## 5115|1279|Language lesson 35
+Language lesson 35. Grammar rules make sentences clear. Listening practice trains the ear for natural speed. Verb tenses show when an action happens.
+## 5116|1279|Language lesson 36
+Language lesson 36. Grammar rules make sentences clear. Verb tenses show when an action happens. Vocabulary grows fastest through daily reading.
+## 5117|1280|Language lesson 37
+Language lesson 37. Vocabulary grows fastest through daily reading. Verb tenses show when an action happens. Listening practice trains the ear for natural speed.
+## 5118|1280|Language lesson 38
+Language lesson 38. Vocabulary grows fastest through daily reading. Verb tenses show when an action happens. Pronunciation improves with shadowing native speakers.
+## 5119|1280|Language lesson 39
+Language lesson 39. Vocabulary grows fastest through daily reading. Verb tenses show when an action happens. Pronunciation improves with shadowing native speakers.
+## 5120|1280|Language lesson 40
+Language lesson 40. Verb tenses show when an action happens. Grammar rules make sentences clear. Pronunciation improves with shadowing native speakers.

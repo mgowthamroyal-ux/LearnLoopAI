@@ -1,0 +1,80 @@
+## 4561|1141|Business lesson 1
+Business lesson 1. Cash flow shows money moving in and out. Market research reduces the risk of a launch. A KPI measures progress toward a goal.
+## 4562|1141|Business lesson 2
+Business lesson 2. Market research reduces the risk of a launch. Cash flow shows money moving in and out. A KPI measures progress toward a goal.
+## 4563|1141|Business lesson 3
+Business lesson 3. Cash flow shows money moving in and out. A budget plans income against expenses. Customer segments group people with similar needs.
+## 4564|1141|Business lesson 4
+Business lesson 4. Customer segments group people with similar needs. A KPI measures progress toward a goal. Cash flow shows money moving in and out.
+## 4565|1142|Business lesson 5
+Business lesson 5. Customer segments group people with similar needs. Market research reduces the risk of a launch. Cash flow shows money moving in and out.
+## 4566|1142|Business lesson 6
+Business lesson 6. A budget plans income against expenses. A KPI measures progress toward a goal. Market research reduces the risk of a launch.
+## 4567|1142|Business lesson 7
+Business lesson 7. Customer segments group people with similar needs. A KPI measures progress toward a goal. Market research reduces the risk of a launch.
+## 4568|1142|Business lesson 8
+Business lesson 8. Cash flow shows money moving in and out. Customer segments group people with similar needs. A budget plans income against expenses.
+## 4569|1143|Business lesson 9
+Business lesson 9. Market research reduces the risk of a launch. A KPI measures progress toward a goal. A budget plans income against expenses.
+## 4570|1143|Business lesson 10
+Business lesson 10. Market research reduces the risk of a launch. Cash flow shows money moving in and out. A budget plans income against expenses.
+## 4571|1143|Business lesson 11
+Business lesson 11. Customer segments group people with similar needs. Cash flow shows money moving in and out. Market research reduces the risk of a launch.
+## 4572|1143|Business lesson 12
+Business lesson 12. Market research reduces the risk of a launch. Cash flow shows money moving in and out. Customer segments group people with similar needs.
+## 4573|1144|Business lesson 13
+Business lesson 13. A budget plans income against expenses. Market research reduces the risk of a launch. A KPI measures progress toward a goal.
+## 4574|1144|Business lesson 14
+Business lesson 14. Market research reduces the risk of a launch. A budget plans income against expenses. Customer segments group people with similar needs.
+## 4575|1144|Business lesson 15
+Business lesson 15. A budget plans income against expenses. Market research reduces the risk of a launch. Cash flow shows money moving in and out.
+## 4576|1144|Business lesson 16
+Business lesson 16. Customer segments group people with similar needs. A budget plans income against expenses. Market research reduces the risk of a launch.
+## 4577|1145|Business lesson 17
+Business lesson 17. A KPI measures progress toward a goal. Cash flow shows money moving in and out. A budget plans income against expenses.
+## 4578|1145|Business lesson 18
+Business lesson 18. A budget plans income against expenses. Customer segments group people with similar needs. Cash flow shows money moving in and out.
+## 4579|1145|Business lesson 19
+Business lesson 19. A budget plans income against expenses. A KPI measures progress toward a goal. Market research reduces the risk of a launch.
+## 4580|1145|Business lesson 20
+Business lesson 20. A budget plans income against expenses. A KPI measures progress toward a goal. Cash flow shows money moving in and out.
+## 4581|1146|Business lesson 21
+Business lesson 21. Customer segments group people with similar needs. Market research reduces the risk of a launch. A KPI measures progress toward a goal.
+## 4582|1146|Business lesson 22
+Business lesson 22. A budget plans income against expenses. Market research reduces the risk of a launch. A KPI measures progress toward a goal.
+## 4583|1146|Business lesson 23
+Business lesson 23. Market research reduces the risk of a launch. Cash flow shows money moving in and out. A budget plans income against expenses.
+## 4584|1146|Business lesson 24
+Business lesson 24. A budget plans income against expenses. Market research reduces the risk of a launch. A KPI measures progress toward a goal.
+## 4585|1147|Business lesson 25
+Business lesson 25. A KPI measures progress toward a goal. Market research reduces the risk of a launch. Customer segments group people with similar needs.
+## 4586|1147|Business lesson 26
+Business lesson 26. Market research reduces the risk of a launch. A KPI measures progress toward a goal. A budget plans income against expenses.
+## 4587|1147|Business lesson 27
+Business lesson 27. Customer segments group people with similar needs. Cash flow shows money moving in and out. A KPI measures progress toward a goal.
+## 4588|1147|Business lesson 28
+Business lesson 28. A KPI measures progress toward a goal. Customer segments group people with similar needs. Market research reduces the risk of a launch.
+## 4589|1148|Business lesson 29
+Business lesson 29. A budget plans income against expenses. Market research reduces the risk of a launch. A KPI measures progress toward a goal.
+## 4590|1148|Business lesson 30
+Business lesson 30. A KPI measures progress toward a goal. Market research reduces the risk of a launch. Customer segments group people with similar needs.
+## 4591|1148|Business lesson 31
+Business lesson 31. Market research reduces the risk of a launch. A budget plans income against expenses. Cash flow shows money moving in and out.
+## 4592|1148|Business lesson 32
+Business lesson 32. Customer segments group people with similar needs. Market research reduces the risk of a launch. A budget plans income against expenses.
+## 4593|1149|Business lesson 33
+Business lesson 33. Cash flow shows money moving in and out. Market research reduces the risk of a launch. Customer segments group people with similar needs.
+## 4594|1149|Business lesson 34
+Business lesson 34. Cash flow shows money moving in and out. Customer segments group people with similar needs. A KPI measures progress toward a goal.
+## 4595|1149|Business lesson 35
+Business lesson 35. Market research reduces the risk of a launch. Customer segments group people with similar needs. A KPI measures progress toward a goal.
+## 4596|1149|Business lesson 36
+Business lesson 36. Market research reduces the risk of a launch. Cash flow shows money moving in and out. A KPI measures progress toward a goal.
+## 4597|1150|Business lesson 37
+Business lesson 37. Customer segments group people with similar needs. A budget plans income against expenses. Cash flow shows money moving in and out.
+## 4598|1150|Business lesson 38
+Business lesson 38. Market research reduces the risk of a launch. Customer segments group people with similar needs. Cash flow shows money moving in and out.
+## 4599|1150|Business lesson 39
+Business lesson 39. Cash flow shows money moving in and out. Customer segments group people with similar needs. A budget plans income against expenses.
+## 4600|1150|Business lesson 40
+Business lesson 40. A KPI measures progress toward a goal. Cash flow shows money moving in and out. Market research reduces the risk of a launch.
